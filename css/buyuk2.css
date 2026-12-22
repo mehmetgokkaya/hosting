@@ -31,7 +31,7 @@ time,mark{display:inline}
 @media all{.BLOG_mobile_video_class{display:none}}
 @media handheld{.BLOG_mobile_video_class{display:inline}.BLOG_video_class{display:none}}
 .post-share-buttons{display:inline-block;margin-top:.5em;vertical-align:middle}
-.share-button{width:20px;height:20px;background:url("https://h.xn--mehmetgkkaya-bjb.com/img/share_buttons_20_2_2.png") no-repeat left !important;overflow:hidden;margin-left:-1px;position:relative}
+.share-button{width:20px;height:20px;background:url("https://h.mehmetgokkaya.com/img/share_buttons_20_2_2.png") no-repeat left !important;overflow:hidden;margin-left:-1px;position:relative}
 .dummy-container{vertical-align:top;padding-left:.3em}
 a:hover.share-button{text-decoration:none;z-index:1}
 .share-button-link-text{display:block;text-indent:-9999px}
